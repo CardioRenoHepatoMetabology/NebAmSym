@@ -2,7 +2,7 @@
 \documentclass[11pt,oneside]{report}
 \usepackage[margin=1in]{geometry}
 \emergencystretch=1em
-\usepackage{fontspec}
+\usepackage[no-math]{fontspec}
 \setmainfont[
   BoldFont=LibertinusSerif-Bold.otf,
   ItalicFont=LibertinusSerif-Italic.otf,
@@ -32,7 +32,7 @@
 \midrule
 \endhead
 \midrule
-\multicolumn{5}{r}{Продолжение на следующей странице }\\
+\multicolumn{5}{r}{Продолжение на следующей странице}\\
 \endfoot
 \bottomrule
 \multicolumn{5}{p{0.96\textwidth}}{\footnotesize Статусы относятся только к указанным документам и юрисдикциям; отсутствие записи в изученных источниках не доказывает отсутствие регистрации во всем мире. Дозы приведены в порядке «небиволол/партнер»; коммерческая карточка, регуляторный перечень состава и действующая инструкция к конкретному препарату не взаимозаменяемы. Для всех строк небиволол метаболизируется преимущественно через CYP2D6; ингибиторы этого фермента могут повышать его экспозицию. Совместное назначение и взаимодополняющие механизмы действия сами по себе не доказывают синергию: необходимы прямое сравнение компонентов и комбинации, заранее заданная нулевая модель аддитивности и оценка свободной экспозиции $R_{\mathrm{exp}}$.}\\
@@ -2263,7 +2263,7 @@ R_{\mathrm{exp}}=\frac{C_{u,\mathrm{model}}}{C_{u,\mathrm{av,ss}}},
 \end{description}
 
 \paragraph{Дополнительные обозначения многомасштабной модели.}
-$A_{\mathrm{NE}}$ --- модельный сигнал норадреналина; $H$ --- латентная тяжесть \gls{ac:ru-khsn}; $R_{\beta_1}$ --- относительная плотность мембранных $\beta_1$-АР; $M_{\mathrm{GDMT}}$ --- вектор фоновой терапии, рекомендованной для соответствующего фенотипа \gls{ac:ru-khsn}. $E_{\mathrm{CYP2D6}}$, $AS_{\mathrm{gen}}$, $K_{\mathrm{CYP2D6}}$, $K_{\mathrm{weight}}$ и $K_{\mathrm{smoke}}$ --- активность фермента, генетический Activity Score и модельные модификаторы клиренса; $C_D,C_L$ --- концентрации d- и l-\glslink{term:nebivolol}{небиволола}; $D(t)$, $\Delta T$ и $\mathbb{I}(\mathrm{Safe},t)$ --- сценарная доза, интервал оценки и индикатор прохождения заранее заданных ограничений безопасности. $B_{\beta_2}$ --- модельная занятость $\beta_2$-АР; $M_{\mathrm{ADRB1}}$, $G_{\beta_1}$ и $V_{\mathrm{CM}}$ --- мРНК, пул созревания в аппарате Гольджи и объем кардиомиоцита; $L_{\mathrm{RyR2}}$ и $[\mathrm{Ca}^{2+}]_{\mathrm{SR}}$ --- утечка через \gls{ac:ryr2} и кальций СПР; $\mathrm{PGC\!-1}\alpha$, $M_{\mathrm{func}}$, $P_{\mathrm{mPTP}}$ и \gls{ac:atp} --- модельные состояния митохондриальной биогенетической программы, функциональной митохондриальной массы, открытия \gls{ac:mptp} и энергетического пула. $C_{\mathrm{ven}}$, $\Delta V_{\mathrm{ven}}$, КДД \gls{ac:ru-lzh}, КПД и $\Delta\mathrm{САД}_{\mathrm{ortho}}$ --- венозная емкость, сдвиг депонированного объема, конечно-диастолическое давление, коронарное перфузионное давление и ортостатический градиент \gls{ac:ru-sad}. $U_{\mathrm{diur}}$, $S_{\mathrm{Na}}$, $H_{\mathrm{heat}}$, $C_{\mathrm{cold}}$, $\sigma$, $U_{\mathrm{alc}}$, $I_{\mathrm{sleep}}$, $I_{\mathrm{inf}}$, $I_{\mathrm{GI}}$ и $I_{\mathrm{tox}}$ --- сценарные индикаторы/входы диуреза, натрия, жары, холода, стресса, алкоголя, нарушения сна, инфекции, желудочно-кишечной потери объема и композитного сигнала неблагоприятного состояния. Эти переменные не являются клиническими порогами или калькуляторами.
+$A_{\mathrm{NE}}$ --- модельный сигнал норадреналина; $H$ --- латентная тяжесть \gls{ac:ru-khsn}; $R_{\beta_1}$ --- относительная плотность мембранных $\beta_1$-АР; $M_{\mathrm{GDMT}}$ --- вектор фоновой терапии, рекомендованной для соответствующего фенотипа \gls{ac:ru-khsn}. $E_{\mathrm{CYP2D6}}$, $AS_{\mathrm{gen}}$, $K_{\mathrm{CYP2D6}}$, $K_{\mathrm{weight}}$ и $K_{\mathrm{smoke}}$ --- активность фермента, генетический Activity Score и модельные модификаторы клиренса; $C_D,C_L$ --- концентрации d- и l-\glslink{term:nebivolol}{небиволола}; $D(t)$, $\Delta T$ и $\mathbb{I}(\mathrm{Safe},t)$ --- сценарная доза, интервал оценки и индикатор прохождения заранее заданных ограничений безопасности. $B_{\beta_2}$ --- модельная занятость $\beta_2$-АР; $M_{\mathrm{ADRB1}}$, $G_{\beta_1}$ и $V_{\mathrm{CM}}$ --- мРНК, пул созревания в аппарате Гольджи и объем кардиомиоцита; $L_{\mathrm{RyR2}}$ и $[\mathrm{Ca}^{2+}]_{\mathrm{SR}}$ --- утечка через \gls{ac:ryr2} и кальций СПР; $\mathrm{PGC\!-1}\alpha$, $M_{\mathrm{func}}$, $P_{\mathrm{mPTP}}$ и \gls{ac:atp} --- модельные состояния митохондриальной биогенетической программы, функциональной митохондриальной массы, открытия \gls{ac:mptp} и энергетического пула. $C_{\mathrm{ven}}$, $\Delta V_{\mathrm{ven}}$, КДД \gls{ac:ru-lzh}, КПД и $\Delta\text{САД}_{\mathrm{ortho}}$ --- венозная емкость, сдвиг депонированного объема, конечно-диастолическое давление, коронарное перфузионное давление и ортостатический градиент \gls{ac:ru-sad}. $U_{\mathrm{diur}}$, $S_{\mathrm{Na}}$, $H_{\mathrm{heat}}$, $C_{\mathrm{cold}}$, $\sigma$, $U_{\mathrm{alc}}$, $I_{\mathrm{sleep}}$, $I_{\mathrm{inf}}$, $I_{\mathrm{GI}}$ и $I_{\mathrm{tox}}$ --- сценарные индикаторы/входы диуреза, натрия, жары, холода, стресса, алкоголя, нарушения сна, инфекции, желудочно-кишечной потери объема и композитного сигнала неблагоприятного состояния. Эти переменные не являются клиническими порогами или калькуляторами.
 \paragraph{Параметры и вспомогательные состояния модели.} $u_{\mathrm{NE}}$ и $u_{\mathrm{BB}}$ --- возмущение нейрогуморального сигнала и экспозиция бета-блокатора; $T_{\mathrm{infl}}$ и $z_{\mathrm{IL6}}$ --- сценарный фактор транскрипции и стандартизованный воспалительный сигнал; $C_{\mathrm{MB}}$, $C_{u,j}$, $E_{\mathrm{ref}}$ и $K_{i,j}$ --- концентрация ингибитора с механизм-зависимым компонентом, свободные концентрации ингибиторов, референсная активность фермента и параметры обратимого ингибирования. $CL_{i,\mathrm{other}}$, $CL_{i,2D6}$, $F_i$, $V_i$, $\mathrm{Input}_i$, $\alpha_i$, $q_{A,\beta_2}$, $D_{\max}$, $\delta D$ и $t_n$ обозначают компоненты клиренса, \glslink{term:biodostupnost}{биодоступность}, объем распределения, вход дозы, чувствительность к \gls{ac:cyp2d6}, конкурентный вклад агониста, модельный предел дозы, шаг изменения дозы и моменты оценки. $V_{\mathrm{ven}}$, $J_{\mathrm{fill}}$, $J_{\mathrm{return}}$, $V_{\mathrm{LV}}$, $V_{\mathrm{ECF}}$, $I_{\mathrm{fluid}}$, $L_{\mathrm{GI}}$, $L_{\mathrm{other}}$, $Q_{\mathrm{Na}}$, $S_{\mathrm{ref}}$, $\mathrm{HR}_{\mathrm{fever}}$ и $T$ --- объемы/потоки, солевая ковариата, референс соли, модельная \gls{ac:ru-chss} при лихорадке и температура; $I_{\mathrm{alc}}$, $\tau_{\mathrm{alc}}$, $a_{\mathrm{acute}}$, $a_{\mathrm{rebound}}$, $a_{\mathrm{sleep}}$, $U_{\mathrm{alc}}$ и $U_{\mathrm{sleep}}$ --- входы и параметры острого/отсроченного алкогольного эффекта и нарушения сна. $N_{\mathrm{OCT3}}$, $N_1$, $N_3$, $V_{\max}$, $K_M$, $p_{\mathrm{PKA}}$, $p_{\mathrm{CaMKII}}$, $p_{\mathrm{PKG}}$, $J_{\mathrm{SERCA2a}}$, $J_{\mathrm{release}}$, $[\mathrm{Ca}^{2+}]_{\mathrm{mito}}$, $J_{\mathrm{ox}}$, $J_{\mathrm{use}}$, $\Phi_{\mathrm{eNOS}}$, $\Phi_{\mathrm{Leu}}$ и $\Phi_{\mathrm{nutr}}$ --- сценарные сигналы, потоки и функции соответствующих субклеточных моделей. Остальные латинские и греческие коэффициенты, включая $k$, $\lambda$, $\gamma$, $\theta$, $\eta$, $q$, $w$ и $K$, являются неизвестными параметрами скорости, связи, веса либо насыщения/ингибирования и требуют оценки; они не задают измеренные физиологические константы.
 
 \section{Замысел и границы монографии}
@@ -4617,9 +4617,9 @@ V. \glslink{term:rozuvastatin}{Розувастатин} & Специфичес�
 C_{\mathrm{ven}}(t)&=C_{\mathrm{ven},0}\exp\{\gamma_3\theta_{\beta_3}(t)\},\\
 \frac{dV_{\mathrm{ven}}}{dt}&=J_{\mathrm{fill}}-J_{\mathrm{return}},\qquad
 \Delta V_{\mathrm{ven}}=V_{\mathrm{ven}}-V_{\mathrm{ven},0},\\
-\mathrm{КДД}_{\mathrm{ЛЖ}}&=f_{\mathrm{KDD}}(V_{\mathrm{ven}},V_{\mathrm{LV}},\mathrm{PKG}_{\mathrm{titin}}),\\
-\mathrm{КПД}(t)&=\mathrm{ДАД}(t)-\mathrm{КДД}_{\mathrm{ЛЖ}}(t),\\
-\Delta\mathrm{САД}_{\mathrm{ortho}}(t)&=\mathrm{САД}_{\mathrm{supine}}(t)-\mathrm{САД}_{\mathrm{standing}}(t).
+\text{КДД}_{\text{ЛЖ}}&=f_{\mathrm{KDD}}(V_{\mathrm{ven}},V_{\mathrm{LV}},\mathrm{PKG}_{\mathrm{titin}}),\\
+\text{КПД}(t)&=\text{ДАД}(t)-\text{КДД}_{\text{ЛЖ}}(t),\\
+\Delta\text{САД}_{\mathrm{ortho}}(t)&=\text{САД}_{\mathrm{supine}}(t)-\text{САД}_{\mathrm{standing}}(t).
 \label{eq:model-venous-perfusion}
 \end{align}
 Знак и величина $\gamma_3$ и функции $f_{\mathrm{KDD}}$ подлежат измерению; уравнения не предназначены для расчета преднагрузки у пациента.
@@ -4640,10 +4640,10 @@ I_{\mathrm{tox}}&=\sum_j w_j z_j(t),\qquad \text{сценарный флаг п�
 Для сценарного анализа табачное подавление \gls{ac:no}-опосредованной вазодилатации можно представить отдельным, пока не калиброванным фактором:
 \begin{align}
 \phi_{\mathrm{smoke,eff}}(t)&=\frac{\phi_{\mathrm{smoke}}(t)}{1+\kappa_{\mathrm{AO}}C_{u,L}(t)},\\
-\mathrm{САД}_{\mathrm{smoke}}(t)&=\mathrm{САД}_{0}(t)+k_{\mathrm{smoke}}\phi_{\mathrm{smoke,eff}}(t)I_{\mathrm{smoke}}(t).
+\text{САД}_{\mathrm{smoke}}(t)&=\text{САД}_{0}(t)+k_{\mathrm{smoke}}\phi_{\mathrm{smoke,eff}}(t)I_{\mathrm{smoke}}(t).
 \label{eq:smoke-redox-scenario}
 \end{align}
-Здесь $\mathrm{САД}_{0}(t)$ — базовое сценарное давление без дымового вклада, $I_{\mathrm{smoke}}$ — индикатор/интенсивность экспозиции, $\phi_{\mathrm{smoke}}$ — коэффициент нарушения \gls{ac:no}-опосредованной вазодилатации, а $C_{u,L}$ — свободная концентрация L-\glslink{term:nebivolol}{небиволола}. Параметры $\kappa_{\mathrm{AO}}$ и $k_{\mathrm{smoke}}$ неизвестны и требуют калибровки; до нее следует задавать $\kappa_{\mathrm{AO}}=0$, а не считать компенсацию установленной. Формула не доказывает прямого перехвата пероксинитрита или причинной связи с 8-изопростаном: для оценки необходимы одновременные измерения экспозиции и валидированных редокс-маркеров, а для клеточной модели — расчет $R_{\mathrm{exp}}$. Она не является клиническим уравнением прогноза \gls{ac:ru-sad}.
+Здесь $\text{САД}_{0}(t)$ — базовое сценарное давление без дымового вклада, $I_{\mathrm{smoke}}$ — индикатор/интенсивность экспозиции, $\phi_{\mathrm{smoke}}$ — коэффициент нарушения \gls{ac:no}-опосредованной вазодилатации, а $C_{u,L}$ — свободная концентрация L-\glslink{term:nebivolol}{небиволола}. Параметры $\kappa_{\mathrm{AO}}$ и $k_{\mathrm{smoke}}$ неизвестны и требуют калибровки; до нее следует задавать $\kappa_{\mathrm{AO}}=0$, а не считать компенсацию установленной. Формула не доказывает прямого перехвата пероксинитрита или причинной связи с 8-изопростаном: для оценки необходимы одновременные измерения экспозиции и валидированных редокс-маркеров, а для клеточной модели — расчет $R_{\mathrm{exp}}$. Она не является клиническим уравнением прогноза \gls{ac:ru-sad}.
 
 \section{Клинические протоколы перевода с других бета-блокаторов на небиволол при коморбидности}
 \label{sec:bb-switching-protocols}
@@ -7258,7 +7258,7 @@ S_{T_i}&=\frac{\operatorname{E}_{\boldsymbol{\theta}_{-i}}\left[\operatorname{Va
 
 При поступлении серийных измерений байесовское обновление можно задать рекурсивно:
 \begin{align}
-\mathbf{y}_k&=\left[\mathrm{\text{ЧСС}}_k,\mathrm{\text{САД}}_k,\mathrm{\text{ДАД}}_k,\Delta m_k\right]^T,\\
+\mathbf{y}_k&=\left[\text{ЧСС}_k,\text{САД}_k,\text{ДАД}_k,\Delta m_k\right]^T,\\
 p(\boldsymbol{\theta}_{\mathrm{ind}}\mid\mathbf{y}_{1:k})&\propto
 p(\mathbf{y}_k\mid\boldsymbol{\theta}_{\mathrm{ind}},\boldsymbol{\theta}_{\mathrm{pop}},\mathbf{u}_{1:k})
 p(\boldsymbol{\theta}_{\mathrm{ind}}\mid\mathbf{y}_{1:k-1}),
@@ -8302,8 +8302,8 @@ L_{\mathrm{RyR2}} &= k_{\ell}[\mathrm{Ca}^{2+}]_{\mathrm{SR}}
 \frac{d\mathrm{PGC\!-1}\alpha}{dt} &= f_P(\mathrm{AMPK},\mathrm{SIRT1},\Phi_{\mathrm{nutr}})-k_P\mathrm{PGC\!-1}\alpha,\\
 \frac{dM_{\mathrm{func}}}{dt} &= k_b\mathrm{PGC\!-1}\alpha-k_dM_{\mathrm{func}},\\
 P_{\mathrm{mPTP}} &= \left[1+\exp\{-\theta_0-\theta_C[\mathrm{Ca}^{2+}]_{\mathrm{mito}}-\theta_R\mathrm{ROS}+\theta_A\mathrm{ATP}\}\right]^{-1},\\
-\frac{d\mathrm{ATP}}{dt} &= J_{\mathrm{ox}}(M_{\mathrm{func}},\mathrm{КПД},O_2,\Phi_{\mathrm{nutr}})
--J_{\mathrm{use}}(\mathrm{\text{ЧСС}}\cdot\mathrm{\text{САД}})-k_{\mathrm{ATP}}\mathrm{ATP}.
+\frac{d\mathrm{ATP}}{dt} &= J_{\mathrm{ox}}(M_{\mathrm{func}},\text{КПД},O_2,\Phi_{\mathrm{nutr}})
+-J_{\mathrm{use}}(\text{ЧСС}\cdot\text{САД})-k_{\mathrm{ATP}}\mathrm{ATP}.
 \label{eq:model-mitochondria-energy}
 \end{align}
 Здесь $P_{\mathrm{mPTP}}$ --- условная вероятность/занятость состояния поры в модели; $\theta$ и функции потоков не калиброваны, а знаки параметров требуют проверки. Для субстратного контура можно раздельно задать доступность \glslink{term:l-arginin}{L-аргинина} относительно \gls{ac:adma} и кофактора BH$_4$, а также \glslink{term:l-leytsin}{L-лейциновый} сигнал Sestrin/GATOR2--\glslink{term:mtorc1}{mTORC1}:
